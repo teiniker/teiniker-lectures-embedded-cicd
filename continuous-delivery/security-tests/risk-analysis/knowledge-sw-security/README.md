@@ -12,4 +12,4 @@ These lists are a **tool for education and awareness** to help programmers to pr
 the kinds of vulnerabilities by identifying and avoiding all-too-common mistakes 
 that occur before software is even shipped. 
 
-*Egon Teiniker, 2025, GPL v3.0*	
+*Egon Teiniker, 2025-2026, GPL v3.0*	
