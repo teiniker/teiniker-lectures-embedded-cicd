@@ -20,4 +20,4 @@ provides tools to create, read, write, append, and list a ZIP file.
 
 * [42.zip](https://unforgettable.dk/)
 
-*Egon Teiniker, 2020-2024, GPL v3.0*
+*Egon Teiniker, 2020-2026, GPL v3.0*

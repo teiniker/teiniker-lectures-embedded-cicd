@@ -3,7 +3,7 @@ import re
 from unicodedata import normalize
 
 class FileManager:
-    BASE_DIRECTORY = "./doc"
+    BASE_DIRECTORY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "doc")
     FILENAME_REGEX = r"^[a-zA-Z0-9 ]{1,25}\.?[a-zA-Z0-9]{0,3}$"
     FILENAME_PATTERN = re.compile(FILENAME_REGEX)
 

@@ -2,7 +2,7 @@
 
 We start the web service from the command line:
 ```
-$ python3 upload_service.py
+$ python upload_service.py
 ```
 
 ## File Upload 
@@ -29,7 +29,7 @@ This upload process works as follows:
         operations on it.
 
 _Example:_ curls sends a file to the server:
-```
+```bash
 $ curl -ik -X POST -F "file=@./images/tux.jpeg" https://localhost:8443/uploads
 
 $ curl -ik --proxy http://localhost:8010 -X POST -F "file=@./images/tux.jpeg" https://localhost:8443/uploads
@@ -106,6 +106,17 @@ On the server side, we validate the uploaded file:
 
 * **Error Logging**: Log validation errors for debugging and analytics.
 
+## Path Traversal Attack
 
+We can use an **Interception Proxy**, to intercept the request and 
+modify the used filename:
 
-*Egon Teiniker, 2020-2024, GPL v3.0*
+```bash
+$ curl -ik --proxy http://localhost:8010 -X POST -F "file=@./images/tux.jpeg" https://localhost:8443/uploads
+```
+
+* Content-Disposition: form-data; name="file"; filename=**"../tux.jpeg"**
+
+Now the files is stored outside of the `uploads` folder.
+
+*Egon Teiniker, 2020-2026, GPL v3.0*

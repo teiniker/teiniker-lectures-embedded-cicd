@@ -93,4 +93,4 @@ FILENAME_PATTERN = re.compile(FILENAME_REGEX)
     If the input does not match the pattern, a `ValueError` is raised 
     with a message indicating the invalid file name.
 
-*Egon Teiniker, 2020-2024, GPL v3.0*
+*Egon Teiniker, 2020-2026, GPL v3.0*

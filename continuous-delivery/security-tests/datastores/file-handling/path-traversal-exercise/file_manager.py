@@ -1,7 +1,7 @@
 import os
 
 class FileManager:
-    BASE_DIRECTORY = "./doc"
+    BASE_DIRECTORY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "doc")
 
     def read_file(self, name):
         if name is None:

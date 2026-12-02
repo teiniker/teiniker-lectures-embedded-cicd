@@ -1,5 +1,7 @@
 # File Type Inspection
 
+# Command Line: file 
+ 
 With the command line tool **file** the types of files can be analyzed, regardless 
 of the file extension.
 
@@ -21,12 +23,14 @@ $ file numbers
 numbers: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=2ef95a4888b911401c671de87fec17a6f711b31f, for GNU/Linux 3.2.0, not stripped
 ```
 
+## Python Magic Library 
+
 **python-magic** is a Python interface to the **libmagic** file type identification 
 library. `libmagic` identifies file types by checking their headers according to a 
 predefined list of file types. 
 
 ```
-$ pip3 install python-magic
+$ pip install python-magic
 ```
 
 
@@ -34,4 +38,4 @@ $ pip3 install python-magic
 
 * [python-magic](https://github.com/ahupp/python-magic)
 
-*Egon Teiniker, 2020-2024, GPL v3.0*
+*Egon Teiniker, 2020-2026, GPL v3.0*
