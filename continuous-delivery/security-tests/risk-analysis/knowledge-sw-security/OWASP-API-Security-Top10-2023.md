@@ -75,4 +75,4 @@ unique vulnerabilities and security risks of
 ## References
 * [OWASP API Security Project](https://owasp.org/www-project-api-security/) 
 
-*Egon Teiniker, 2025, GPL v3.0*	
+_Egon Teiniker, 2025-2026, GPL v3.0_

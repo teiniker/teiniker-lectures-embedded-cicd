@@ -4,7 +4,7 @@ The [OWASP Top 10](https://owasp.org/www-project-top-ten/) is a standard awarene
 for developers and web application security. It represents a broad consensus about the most
 critical security risks to web applications.
 
-## Top 10 – 2021
+## Top 10 - 2021
 
 * **A01:2021-Broken Access Control**\
     Access control enforces policy such that users cannot act outside of their intended permissions. Failures typically lead to unauthorized information disclosure, modification, or destruction of all data or performing a business function outside the user's limits
@@ -46,4 +46,4 @@ critical security risks to web applications.
 * [OWASP Top Ten](https://owasp.org/www-project-top-ten/)
 * [Jim Manico - OWASP Top 10 2021](https://youtu.be/iXeQGM_ogfY)
 
-*Egon Teiniker, 2025, GPL v3.0*	
+_Egon Teiniker, 2025-2026, GPL v3.0_	
