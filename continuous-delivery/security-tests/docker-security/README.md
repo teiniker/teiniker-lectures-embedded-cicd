@@ -102,4 +102,4 @@ There are a number of **security issues with Docker containers** that we need to
 	* [How To Secure & Harden Docker Containers](https://youtu.be/CQLtT_qeB40)
 	
 
-*Egon Teiniker, 2025, GPL v3.0*
+*Egon Teiniker, 2025-2026, GPL v3.0*
