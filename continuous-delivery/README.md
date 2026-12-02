@@ -8,10 +8,12 @@ enabling rapid and reliable releases to production at any time.
 
 * Acceptance Stage
     - [Acceptance Tests](https://github.com/teiniker/teiniker-lectures-embedded-softwarequality/tree/main/testing/acceptance-tests)
+        - Demo: [jenkins-cicd-flask](acceptance-tests/jenkins-cicd-flask/) 
+    
     - [Security Tests](security-tests/)
         - [Data Stores](security-tests/datastores/)
         
 
 * [Release Into Production](release-into-production/README.md)
 
-_Egon Teiniker, 2025, GPL v3.0_    
+_Egon Teiniker, 2025-2026, GPL v3.0_    
