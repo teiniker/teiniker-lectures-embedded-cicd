@@ -87,4 +87,4 @@ token or an authenticator app (something you have). This is called
 * [Common-Credentials](https://github.com/danielmiessler/SecLists/tree/master/Passwords/Common-Credentials)
 
 
-*Egon Teiniker, 2019-2026, GPL v3.0*
+*Egon Teiniker, 2025-2026, GPL v3.0*
