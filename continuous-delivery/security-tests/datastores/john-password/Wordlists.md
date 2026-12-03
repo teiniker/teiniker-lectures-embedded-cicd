@@ -1,7 +1,7 @@
 # Wordlists
 
 Wordlists are used to **crack passwords**. But we can also check user passwords
-against a list of common passwords to reject week choices.
+against a list of common passwords to reject weak choices.
 
 ## Most Common Passwords Lists
 
@@ -90,3 +90,5 @@ Example: All strings of length 4
     aaba
     ...    
 ```
+
+*Egon Teiniker, 2025-2026, GPL v3.0*
