@@ -1,0 +1,20 @@
+Exercise: SQL Injection - Search App
+-------------------------------------------------------------------------------
+
+The given web application takes a username and uses it to query the
+database (see README.md).
+
+A) Manual Test
+Run the web application and search for two usernames: "homer" and "marge".
+Use ZAP to intercept the HTTP communication.
+
+B) Active Scan
+Run ZAP's Active Scan to find the SQL injection (SQLi) vulnerability.
+
+C) sqlmap
+Use sqlmap to dump the "users" table from the database.
+
+D) Mitigation
+Fix the implementation in search_app.py to prevent SQL injection.
+
+
