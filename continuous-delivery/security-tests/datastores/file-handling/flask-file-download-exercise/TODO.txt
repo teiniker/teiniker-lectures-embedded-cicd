@@ -1,0 +1,21 @@
+Exercise: File Download - Path Traversal Mitigation
+-------------------------------------------------------------------------------
+
+Given a Flask web application that lets a client download files from the
+"images" directory (file_service.py).
+
+The current implementation joins the user-supplied filename directly to the
+directory and passes it to send_file(). It is therefore vulnerable to a path
+traversal attack: an attacker can read files outside the "images" directory.
+
+Reproduce the attack, for example:
+
+    $ curl -i "http://localhost:8080/..%2ffile_service.py"
+    $ curl -i "http://localhost:8080/..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd"
+
+Task: Implement a mitigation so that only files inside the "images"
+directory can be downloaded, and every attempt to escape it is rejected
+with "404 Not Found".
+
+Tip: Flask provides the "send_from_directory()" function, which performs a
+safe join and blocks path traversal.
