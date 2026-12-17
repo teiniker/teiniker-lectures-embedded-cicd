@@ -12,7 +12,9 @@ enabling rapid and reliable releases to production at any time.
     
     - [Security Tests](security-tests/)
         - [Data Stores](security-tests/datastores/)
-        - [Docker](security-tests/docker/)
+        - [Docker Security](security-tests/docker/)
+        - [MQTT Security](security-tests/mqtt-security/)
+        - [API Security](security-tests/api-security/)
 
 * [Release Into Production](release-into-production/README.md)
 
