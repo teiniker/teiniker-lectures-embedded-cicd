@@ -1,7 +1,7 @@
 Exercise: File Download - Path Traversal Mitigation
 -------------------------------------------------------------------------------
 
-Given a Flask web application that lets a client download files from the
+Given a Flask web service that lets a client download files from the
 "images" directory (file_service.py).
 
 The current implementation joins the user-supplied filename directly to the
@@ -19,3 +19,5 @@ with "404 Not Found".
 
 Tip: Flask provides the "send_from_directory()" function, which performs a
 safe join and blocks path traversal.
+
+See: https://tedboy.github.io/flask/generated/flask.send_from_directory.html
