@@ -128,4 +128,4 @@ $ mosquitto_sub -h localhost -p 8883 --cafile certs/ca.crt --insecure -t sensors
 * [Mosquitto Documentation](https://mosquitto.org/documentation/)
 * [DockerHub: eclipse-mosquitto](https://hub.docker.com/_/eclipse-mosquitto)
 
-_Nicoletta Kähling, Egon Teiniker, 2025, GPL v3.0_
+_Nicoletta Kähling, Egon Teiniker, 2025-2026, GPL v3.0_

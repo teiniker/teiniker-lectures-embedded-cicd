@@ -74,18 +74,19 @@ homer:$7$101$pPmJ4Nn/EtNUWR5M$KftBLTEynldi63eZJ3NGvkaXtvWrdRCrYT4uEqKdqOsM61duU2
 marge:$7$101$mlJfzwH/D5/SPxFB$QOrQgrAREXtxCxFsv3ExIegkvVHuuUG2Z52IZwPaZj3YioDG6MXLuDb3mzRh8XydvCXVUr/6ElXvuxcbwFYnjQ==
 ```
 
-Mosquitto uses **scrypt** to store passwords.
-A strong, modern, memory-hard algorithm designed to resist GPU and ASIC cracking.
-
-The prefix `$7$` is the identifier for scrypt in the "modular crypt format" 
-(MCF) used by several systems (notably libscrypt, OpenBSD, various PAM modules, 
-and some Linux distributions):
+Mosquitto doesn't store the passwords as plain text. By default, version 2.0
+uses **PBKDF2** with SHA-512 and a random salt for each password.
 
 _Example:_ `$7$101$pPmJ4Nn/EtNUWR5M$KftBLTEynldi63eZJ3NGvkaXtvWrdRCrYT4uEqKdqOsM61duU2Mbhpd5xNYV56P41VsKIPRJfKtFsPpFl3Nq/w==`
-* `$7$`: scrypt identifier
-* `101`: scrypt cost parameters (encoded)
+* `$7$`: Mosquitto's identifier for PBKDF2 with SHA-512
+* `101`: Number of iterations
 * `pPmJ4Nn/EtNUWR5M`: Base64-encoded salt
-* `KftBLT...Nq/w==`: Base64-encoded scrypt hash
+* `KftBLT...Nq/w==`: Base64-encoded hash value
+
+Because of the salt, equal passwords have different hash values. However,
+PBKDF2 is not a memory-hard algorithm, and 101 iterations are very few. If an
+attacker gets the password file, weak passwords can be cracked quickly. Thus,
+use long random passwords and protect the password file.
 
 
 
@@ -186,4 +187,4 @@ we must use the `--insecure` flag on the client side.
 * [Mosquitto: Authentication Methods](https://mosquitto.org/documentation/authentication-methods/)
 * [Mosquitto: mosquitto_passwd man page](https://mosquitto.org/man/mosquitto_passwd-1.html)
 
-_Nicoletta Kähling, Egon Teiniker, 2025, GPL v3.0_
+_Nicoletta Kähling, Egon Teiniker, 2025-2026, GPL v3.0_
