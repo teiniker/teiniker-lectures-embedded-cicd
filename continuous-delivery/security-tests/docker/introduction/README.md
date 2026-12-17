@@ -106,7 +106,7 @@ to manage:
 
     * Use **automated tools** to check images for known vulnerabilities:
         [Trivy](https://github.com/aquasecurity/trivy)
-        (see our [Trivy examples](../trivy/README.md)),
+        (see our [Trivy examples](../image-analysis/trivy/README.md)),
         [Grype](https://github.com/anchore/grype),
         [Clair](https://github.com/quay/clair),
         [Docker Scout](https://docs.docker.com/scout/).
