@@ -26,4 +26,4 @@ Using TLS (HTTPS) for REST services is fundamental to security:
 
 * Prabath Siriwardena, Nuwan Dias. **Microservices Security in Action**. MANNING 2020
 
-_Egon Teiniker, 2025, GPL v3.0_
+_Egon Teiniker, 2025-2026, GPL v3.0_
