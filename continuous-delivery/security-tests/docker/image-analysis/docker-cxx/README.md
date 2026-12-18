@@ -146,7 +146,7 @@ a service, but not for a program that terminates immediately.
 ## Clean Up
 
 ```bash
-$ docker image rm hello-cmake:latest hello-cmake:multi-stage hello-cmake:build
+$ docker image rm hello-cmake:latest 
 ```
 
 

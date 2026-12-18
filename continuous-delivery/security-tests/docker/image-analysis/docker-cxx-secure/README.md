@@ -181,7 +181,7 @@ libraries linked into the executable come from the build stage, so we have to
 ## Clean Up
 
 ```bash
-$ docker image rm hello-cmake-secure:latest hello-cmake-secure:build
+$ docker image rm hello-cmake-secure:latest 
 ```
 
 
